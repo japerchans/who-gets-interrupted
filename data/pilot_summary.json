@@ -1,0 +1,42 @@
+{
+ "teens": {
+  "n": 40,
+  "cer_micro": 0.4978,
+  "cer_mean": 0.6238,
+  "clips_with_internal_silence": 18,
+  "max_internal_silence_s": 0.72,
+  "mean_duration_s": 4.04
+ },
+ "twenties": {
+  "n": 40,
+  "cer_micro": 0.3649,
+  "cer_mean": 0.3987,
+  "clips_with_internal_silence": 17,
+  "max_internal_silence_s": 0.95,
+  "mean_duration_s": 4.94
+ },
+ "fourties": {
+  "n": 40,
+  "cer_micro": 0.3133,
+  "cer_mean": 0.3779,
+  "clips_with_internal_silence": 21,
+  "max_internal_silence_s": 2.81,
+  "mean_duration_s": 5.42
+ },
+ "sixties": {
+  "n": 40,
+  "cer_micro": 0.4013,
+  "cer_mean": 0.5024,
+  "clips_with_internal_silence": 21,
+  "max_internal_silence_s": 1.61,
+  "mean_duration_s": 5.37
+ },
+ "seventies": {
+  "n": 7,
+  "cer_micro": 0.0479,
+  "cer_mean": 0.0481,
+  "clips_with_internal_silence": 5,
+  "max_internal_silence_s": 0.55,
+  "mean_duration_s": 7.17
+ }
+}
